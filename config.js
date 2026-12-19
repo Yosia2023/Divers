@@ -1,7 +1,7 @@
 // =========================================================================
 // KONFIGURASI API GOOGLE APPS SCRIPT (UBAH LINK /exec DI BAWAH INI)
 // =========================================================================
-const APPS_SCRIPT_API_URL = "https://script.google.com/macros/s/PASTE_DEPLOYMENT_ID_ANDA/exec";
+const APPS_SCRIPT_API_URL = "https://script.google.com/macros/s/AKfycbymtFjYLOiB4LDPfVHVpCIw-ExnY2z8hNjNCaQ-oI9fykjptEqr4duRUPOLhLafeXVWYA/exec";
 
 // =========================================================================
 // JEMBATAN OTOMATIS FRONTEND (GITHUB / VERCEL) -> GOOGLE APPS SCRIPT
