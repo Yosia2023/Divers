@@ -5745,16 +5745,18 @@
     </table>
     <br>
     <table>
-      <tr><th colspan="3" style="background-color:#9a3412;color:#ffffff;">APPROVAL LINTAS DIVISI — LEVEL MANAGER / ASMAN</th></tr>
+      <tr><th colspan="4" style="background-color:#9a3412;color:#ffffff;">APPROVAL LINTAS DIVISI — LEVEL MANAGER / ASMAN &amp; HEAD OF R&amp;D</th></tr>
       <tr>
-        <td align="center" style="font-weight:bold;background:#fff7ed;width:240px;">Manager / Asman Raw Material</td>
-        <td align="center" style="font-weight:bold;background:#fff7ed;width:240px;">Manager / Asman Andev FG</td>
-        <td align="center" style="font-weight:bold;background:#fff7ed;width:240px;">Manager / Asman Formulasi</td>
+        <td align="center" style="font-weight:bold;background:#fff7ed;width:220px;">Manager / Asman Raw Material</td>
+        <td align="center" style="font-weight:bold;background:#fff7ed;width:220px;">Manager / Asman Andev FG</td>
+        <td align="center" style="font-weight:bold;background:#fff7ed;width:220px;">Manager / Asman Formulasi</td>
+        <td align="center" style="font-weight:bold;background:#ffedd5;width:220px;">Head of R&amp;D</td>
       </tr>
       <tr style="height:65px;">
-        <td></td><td></td><td></td>
+        <td></td><td></td><td></td><td></td>
       </tr>
       <tr>
+        <td align="center">( ............................ )<br>Tgl: ...../...../20.....</td>
         <td align="center">( ............................ )<br>Tgl: ...../...../20.....</td>
         <td align="center">( ............................ )<br>Tgl: ...../...../20.....</td>
         <td align="center">( ............................ )<br>Tgl: ...../...../20.....</td>
@@ -5803,6 +5805,7 @@
           "Manager / Asman Raw Material",
           "Manager / Asman Andev FG",
           "Manager / Asman Formulasi",
+          "Head of R&D",
         ];
 
         const win = window.open("", "_blank");
@@ -5883,7 +5886,7 @@
           doc += `<td><div class="sig-role">${role}</div><div class="sig-space"></div><div class="sig-footer"><div class="sig-line">( ........................................ )</div><div class="sig-date">Tanggal: ....... / ....... / 20.......</div></div></td>`;
         });
         doc += `</tr></table>
-        <div class="approval-sub">2. Disetujui — Level Manager / Assistant Manager</div>
+        <div class="approval-sub">2. Disetujui — Level Manager / Assistant Manager &amp; Head of R&amp;D</div>
         <table class="sig-table"><tr>`;
         mgrApprovers.forEach((role) => {
           doc += `<td><div class="sig-role">${role}</div><div class="sig-space"></div><div class="sig-footer"><div class="sig-line">( ........................................ )</div><div class="sig-date">Tanggal: ....... / ....... / 20.......</div></div></td>`;
